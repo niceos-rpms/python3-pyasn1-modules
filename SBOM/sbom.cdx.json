@@ -1,0 +1,134 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://pypi.python.org/pypi/pyasn1-modules"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-2-Clause"
+          }
+        }
+      ],
+      "name": "python3-pyasn1-modules",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "python3-pyasn1-modules"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "0.4.2-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "e6438f74cdeb6e0e0e6d2ee1335dd6a10ae9c3be8078ad6a8187fef4ee86d563"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "63c3931091ae5c2983186cd75ca1437bfbdbae80c93d92956f2b321a25070ed9"
+        }
+      ],
+      "purl": "pkg:rpm/python3-pyasn1-modules@0.4.2-1",
+      "type": "library",
+      "version": "0.4.2-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "677091de870a80aae844b1ca6134f54652fa2c8c5a52aa396440ac3106e941e6"
+        }
+      ],
+      "name": "pyasn1_modules-0.4.2.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://files.pythonhosted.org/packages/e9/e6/78ebbb10a8c8e4b61a59249394a4a594c1a7af95593dc933a349c8d00964/pyasn1_modules-0.4.2.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "pyasn1_modules-0.4.2.tar.gz"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "name": "pyasn1-modules",
+      "properties": [
+        {
+          "name": "niceos:shadow_of_rpm",
+          "value": "python3-pyasn1-modules"
+        },
+        {
+          "name": "niceos:package_dir",
+          "value": "python3-pyasn1-modules"
+        }
+      ],
+      "purl": "pkg:pypi/pyasn1-modules@0.4.2",
+      "type": "library",
+      "version": "0.4.2"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://pypi.python.org/pypi/pyasn1-modules"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-2-Clause"
+          }
+        }
+      ],
+      "name": "python3-pyasn1-modules",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "python3-pyasn1-modules"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "0.4.2-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "e6438f74cdeb6e0e0e6d2ee1335dd6a10ae9c3be8078ad6a8187fef4ee86d563"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "63c3931091ae5c2983186cd75ca1437bfbdbae80c93d92956f2b321a25070ed9"
+        }
+      ],
+      "purl": "pkg:rpm/python3-pyasn1-modules@0.4.2-1",
+      "type": "library",
+      "version": "0.4.2-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

@@ -1,0 +1,102 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:python3-pyasn1-modules:python3-pyasn1-modules:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "python3-devel",
+      "python3-setuptools",
+      "python3-wheel"
+    ],
+    "Requires": [
+      "python3",
+      "python3-pyasn1"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_pypi": "pkg:pypi/pyasn1-modules@0.4.2",
+    "purl_rpm": "pkg:rpm/python3-pyasn1-modules@0.4.2-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": true,
+      "name": "pyasn1-modules",
+      "version": "0.4.2"
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "63c3931091ae5c2983186cd75ca1437bfbdbae80c93d92956f2b321a25070ed9",
+  "metadata_format": 2,
+  "package_dir": "python3-pyasn1-modules",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/python3-pyasn1-modules.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "pyasn1_modules-0.4.2.tar.gz",
+        "gost12": "baad36bd591237a132df5b80868a5a5bd4e0c67376524d82cadb060987b7f084",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "pyasn1_modules-0.4.2.tar.gz",
+        "remote_url": "https://files.pythonhosted.org/packages/e9/e6/78ebbb10a8c8e4b61a59249394a4a594c1a7af95593dc933a349c8d00964/pyasn1_modules-0.4.2.tar.gz",
+        "sha256": "677091de870a80aae844b1ca6134f54652fa2c8c5a52aa396440ac3106e941e6",
+        "size": 307892,
+        "token": "https://files.pythonhosted.org/packages/e9/e6/78ebbb10a8c8e4b61a59249394a4a594c1a7af95593dc933a349c8d00964/pyasn1_modules-0.4.2.tar.gz",
+        "wanted": "pyasn1_modules-0.4.2.tar.gz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "0.4.2-1",
+    "gost12": "74b6f39e18334972fed1041d7af951cf7883d7c691d02d79b5577921ff3f1c1f",
+    "license": "BSD-2-Clause",
+    "name_tag": "python3-pyasn1-modules",
+    "preprocessed_sha256": "1e9b7e72c580385ba0457492a788905af76446fb8b9aa702eb58b6218f167fea",
+    "release": "1",
+    "sha256": "e6438f74cdeb6e0e0e6d2ee1335dd6a10ae9c3be8078ad6a8187fef4ee86d563",
+    "summary": "ASN.1 modules for the pyasn1 library",
+    "url": "https://pypi.python.org/pypi/pyasn1-modules",
+    "version": "0.4.2"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "files.pythonhosted.org",
+      "pypi.python.org"
+    ]
+  }
+}

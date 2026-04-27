@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "pyasn1_modules-0.4.2.tar.gz",
+      "gost12": "baad36bd591237a132df5b80868a5a5bd4e0c67376524d82cadb060987b7f084",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "pyasn1_modules-0.4.2.tar.gz",
+      "remote_url": "https://files.pythonhosted.org/packages/e9/e6/78ebbb10a8c8e4b61a59249394a4a594c1a7af95593dc933a349c8d00964/pyasn1_modules-0.4.2.tar.gz",
+      "sha256": "677091de870a80aae844b1ca6134f54652fa2c8c5a52aa396440ac3106e941e6",
+      "size": 307892,
+      "token": "https://files.pythonhosted.org/packages/e9/e6/78ebbb10a8c8e4b61a59249394a4a594c1a7af95593dc933a349c8d00964/pyasn1_modules-0.4.2.tar.gz",
+      "wanted": "pyasn1_modules-0.4.2.tar.gz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "python3-pyasn1-modules",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "0.4.2-1",
+    "name": "python3-pyasn1-modules",
+    "release": "1",
+    "version": "0.4.2"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "python3-pyasn1-modules.spec",
+    "gost12": "74b6f39e18334972fed1041d7af951cf7883d7c691d02d79b5577921ff3f1c1f",
+    "preprocessed_sha256": "1e9b7e72c580385ba0457492a788905af76446fb8b9aa702eb58b6218f167fea",
+    "sha256": "e6438f74cdeb6e0e0e6d2ee1335dd6a10ae9c3be8078ad6a8187fef4ee86d563"
+  }
+}
